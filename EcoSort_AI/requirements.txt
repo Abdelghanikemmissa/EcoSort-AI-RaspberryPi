@@ -1,0 +1,6 @@
+opencv-python
+numpy
+tflite-runtime
+gpiozero
+smbus2
+Pillow
